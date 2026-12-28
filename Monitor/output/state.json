@@ -1,0 +1,47 @@
+{
+  "articles": {
+    "MzI4OTA1NzQ1OQ==:2649626918:1": {
+      "account": "飞致云",
+      "attempts": 1,
+      "complete": true,
+      "file": "articles/fit2cloud/2026-07-27-飞致云发布1Panel-AI一体机产品家族-40a488.md",
+      "processed_at": "2026-12-01T19:56:04+08:00",
+      "published": "2026-07-27T11:57+08:00",
+      "run_date": "2026-12-01",
+      "status": "done",
+      "summary": "飞致云发布面向企业AI私有化的1Panel AI一体机，集成1Panel企业版与MaxKB。AI网关统一管理API入口与密钥，另有Skill Hub、MCP Hub。搭载Qwen 35B/27B、DeepSeek V4 Flash。",
+      "summary_source": "llm",
+      "title": "飞致云发布1Panel AI一体机产品家族",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4OTA1NzQ1OQ==&mid=2649626918&idx=1&sn=03884291be99274af4c2fa68dbd7923a&chksm=f52fcf6ef41f7bcfe7e3ca9a43406b5fc26d71d608d8055c531d224ff744dfdcecd0132376fe"
+    },
+    "MzI4OTA1NzQ1OQ==:2649627069:1": {
+      "account": "飞致云",
+      "attempts": 1,
+      "complete": true,
+      "file": "articles/fit2cloud/2026-09-30-飞致云开源社区月度动态报告（2026年9月）-29dff5.md",
+      "processed_at": "2026-12-01T19:56:04+08:00",
+      "published": "2026-09-30T14:00+08:00",
+      "run_date": "2026-12-01",
+      "status": "done",
+      "summary": "1Panel AI网关9月2日开放独立部署，10人及以下团队免费，v1.1.0、v1.2.0新增LDAP、OIDC登录与MFA。MaxKB v2.10.6 LTS新增默认模型设置。",
+      "summary_source": "llm",
+      "title": "飞致云开源社区月度动态报告（2026年9月）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4OTA1NzQ1OQ==&mid=2649627069&idx=1&sn=8dd865231b0498d1624c8277b26deb61&chksm=f52cfdbd787a44ad4145470216edae80536abc77f58bf298d092940ae875eb2f36ce81bf01c6"
+    },
+    "MzI4OTA1NzQ1OQ==:2649627085:1": {
+      "account": "飞致云",
+      "attempts": 1,
+      "complete": true,
+      "file": "articles/fit2cloud/2026-10-30-飞致云开源社区月度动态报告（2026年10月）-1de920.md",
+      "processed_at": "2026-12-01T19:56:04+08:00",
+      "published": "2026-10-30T14:00+08:00",
+      "run_date": "2026-12-01",
+      "status": "done",
+      "summary": "1Panel AI网关v1.4.0新增离线安装与PostgreSQL支持，v1.5.0起社区版并发上限升至30。MaxKB发布v2.10.7、v2.10.8 LTS，JumpServer发布v5.1.0。",
+      "summary_source": "llm",
+      "title": "飞致云开源社区月度动态报告（2026年10月）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4OTA1NzQ1OQ==&mid=2649627085&idx=1&sn=e68affccd2a115aa15c166fb815d946a&chksm=f567b09b4088c6f386680712d855c738863c2045df89457c80ce6c9f1fd9b1b13bbc188531ef"
+    }
+  },
+  "version": 1
+}

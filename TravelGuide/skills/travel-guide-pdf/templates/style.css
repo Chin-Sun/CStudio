@@ -1,0 +1,53 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{font-size:calc(14px*var(--s,1))}
+body{margin:0;font-family:"PingFang SC","Hiragino Sans GB","STHeiti","Noto Sans CJK SC",sans-serif;color:#1f2d33;
+ -webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:.78rem;line-height:1.5}
+.page{width:210mm;height:297mm;display:flex;flex-direction:column;overflow:hidden;page-break-after:always;background:#fff}
+.page.last{page-break-after:auto}
+.hero{background:linear-gradient(135deg,#0f4c5c,#1b7a8c);color:#fff;padding:9mm 12mm 6mm}
+.brand{font-size:.62rem;letter-spacing:.18em;opacity:.85}
+.hero h1{margin:1.5mm 0 0;font-size:1.9rem;line-height:1.2}
+.sub{margin:1mm 0 3mm;font-size:.85rem;opacity:.92}
+.chip{display:inline-block;margin:0 2mm 1mm 0;padding:.5mm 2.6mm;border-radius:10px;background:rgba(255,255,255,.18);font-size:.68rem}
+.runhead{padding:5mm 12mm 2mm;font-size:.66rem;letter-spacing:.08em;color:#fff;background:#0f4c5c}
+.pbody{flex:1 1 auto;min-height:0;padding:4mm 12mm 0;overflow:hidden}
+h2{margin:3mm 0 1.6mm;padding-left:2.4mm;border-left:1.2mm solid #e36414;font-size:.98rem;color:#0f4c5c;line-height:1.2}
+h2.after{margin-top:4mm}
+.overview{margin:0 0 2mm;font-size:.8rem}
+.hl{margin-bottom:1.5mm}
+.hl span{display:inline-block;margin:0 2mm 1mm 0;padding:.4mm 2.4mm;border-radius:3px;background:#e8f3f5;color:#0f4c5c;font-size:.7rem;font-weight:600}
+.legend{font-size:.64rem;color:#5b6b72;margin-top:1mm}
+.tag{display:inline-block;margin:0 1.2mm 0 3mm;padding:0 1.8mm;border-radius:3px;font-size:.6rem;font-weight:700;line-height:1.5}
+.legend .tag:first-child{margin-left:0}
+.tag.confirm{background:#ffe9a8;color:#7a5a00}
+.tag.verify{background:#ffd3b0;color:#8a3b00}
+.day{margin-bottom:2.4mm;border:.3mm solid #cfdfe3;border-radius:2mm;overflow:hidden;page-break-inside:avoid}
+.dayhead{display:flex;justify-content:space-between;align-items:baseline;padding:1.4mm 3mm;background:#e8f3f5}
+.dayhead b{color:#0f4c5c;font-size:.88rem}
+.dayhead i{font-style:normal;font-size:.64rem;color:#46606a}
+.slot{display:flex;padding:1.4mm 3mm;border-top:.2mm solid #e3edf0}
+.when{flex:0 0 23mm;font-size:.64rem;color:#46606a;white-space:nowrap}
+.when b{display:block;color:#e36414;font-size:.72rem}
+.what{flex:1}
+.what strong{font-size:.8rem}
+.what p{margin:0;font-size:.72rem;color:#33454c}
+.what em{display:block;font-style:normal;font-size:.64rem;color:#1b7a8c}
+table{width:100%;border-collapse:collapse;font-size:.7rem}
+th{background:#0f4c5c;color:#fff;text-align:left;padding:1mm 2mm;font-weight:600}
+td{padding:1mm 2mm;border-bottom:.2mm solid #dbe6e9;vertical-align:top}
+tr.sum td{font-weight:700;background:#f3f8f9;border-top:.4mm solid #0f4c5c}
+td.num{white-space:nowrap;text-align:right}
+.tbl-confirm td:first-child{background:#fff6d6;font-weight:600;width:28%}
+.tbl-verify td:first-child{background:#fff0e3;font-weight:600;width:27%}
+.kv{margin:0 0 1mm}.kv b{color:#0f4c5c}
+.tips{margin:1mm 0 0;padding-left:4.5mm;font-size:.7rem}
+.cards{display:flex;gap:2.5mm}
+.card{flex:1;border:.3mm solid #cfdfe3;border-radius:2mm;padding:1.6mm 2.4mm;font-size:.68rem}
+.card b{display:block;color:#0f4c5c;font-size:.8rem}
+.card .pr{color:#e36414;font-weight:700}
+.note{margin:1.2mm 0 0;font-size:.62rem;color:#5b6b72}
+.banner{margin-bottom:2mm;padding:1.4mm 3mm;background:#ffd3b0;color:#8a3b00;border-radius:2mm;font-size:.7rem;font-weight:600}
+.appx td{font-size:.64rem}.appx td:first-child{font-weight:600;white-space:nowrap;width:24%}.appx td:nth-child(2){white-space:nowrap}
+.src{margin:1mm 0 0;font-size:.58rem;color:#6b7b82;word-break:break-all}
+footer{flex:0 0 auto;margin:0 12mm 4mm;display:flex;justify-content:space-between;font-size:.6rem;color:#7a8a90;border-top:.2mm solid #cfdfe3;padding-top:1.4mm}

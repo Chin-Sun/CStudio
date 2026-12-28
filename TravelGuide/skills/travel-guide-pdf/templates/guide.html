@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="--s:{{scale}}"><head><meta charset="utf-8"><title>{{title}}</title>
+<style>{{css}}</style></head>
+<body>
+<section class="page" id="pg1">
+  <header class="hero">
+    <div class="brand">CHERRY STUDIO · 旅行顾问</div>
+    <h1>{{title}}</h1><p class="sub">{{subtitle}}</p>
+    <div class="chips">{{meta_chips}}</div>
+  </header>
+  <div class="pbody">
+    {{offline_banner}}
+    <p class="overview">{{overview}}</p>
+    <div class="hl">{{highlights}}</div>
+    <div class="legend"><span class="tag confirm">待确认</span>需要您提供或确认的信息
+      <span class="tag verify">需核实</span>可能变化,出行前请核实</div>
+    <h2>行程安排</h2>
+    {{day1}}{{day2}}
+  </div>
+  <footer>{{footer1}}</footer>
+</section>
+<section class="page" id="pg2">
+  <div class="runhead">{{city}} · 3日行程攻略</div>
+  <div class="pbody">
+    {{day3}}
+    <h2>待客户确认的信息</h2>
+    {{confirm_table}}
+    <h2>交通</h2>
+    {{transport}}
+    <h2>住宿区域建议</h2>{{lodging}}
+  </div>
+  <footer>{{footer2}}</footer>
+</section>
+<section class="page last" id="pg3">
+  <div class="runhead">{{city}} · 3日行程攻略</div>
+  <div class="pbody">
+    <h2>大致预算</h2>{{budget}}
+    <h2>需核实的信息</h2>{{verify_table}}
+    <h2>附录:使用的工具与 Skill</h2>{{appendix}}
+  </div>
+  <footer>{{footer3}}</footer>
+</section>
+{{measure_script}}
+</body></html>

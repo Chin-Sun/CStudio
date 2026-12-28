@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-12-01T19:56:04+08:00",
+  "discover": [
+    {
+      "source_id": "fit2cloud",
+      "query": "飞致云",
+      "status": "ok",
+      "links_total": 10,
+      "links_matched": 3,
+      "detail": ""
+    },
+    {
+      "source_id": "fit2cloud",
+      "query": "MaxKB 飞致云",
+      "status": "empty",
+      "links_total": 0,
+      "links_matched": 0,
+      "detail": "搜狗返回「empty」"
+    }
+  ],
+  "new": [
+    "MzI4OTA1NzQ1OQ==:2649626918:1",
+    "MzI4OTA1NzQ1OQ==:2649627085:1",
+    "MzI4OTA1NzQ1OQ==:2649627069:1"
+  ],
+  "notes": [],
+  "stats": {
+    "sources_checked": 1,
+    "candidates": 3,
+    "skipped_known": 0,
+    "pending": 0,
+    "failed": 0
+  },
+  "finished_at": "2026-12-01T19:56:15+08:00",
+  "date": "2026-12-01"
+}

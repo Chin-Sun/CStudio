@@ -1,0 +1,21 @@
+{
+  "output_dir": "output",
+  "inbox": "inbox.txt",
+  "timezone_offset_hours": 8,
+  "min_body_chars": 300,
+  "max_attempts": 3,
+  "request_timeout_s": 30,
+  "request_interval_s": 3,
+  "max_fetch_per_run": 20,
+  "sources": [
+    {
+      "id": "fit2cloud",
+      "name": "飞致云",
+      "biz": "MzI4OTA1NzQ1OQ==",
+      "user_name": "gh_e9f500d98184",
+      "queries": ["飞致云", "MaxKB 飞致云"],
+      "title_keywords": [],
+      "enabled": true
+    }
+  ]
+}
